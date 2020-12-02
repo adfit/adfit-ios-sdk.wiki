@@ -1,2 +1,3 @@
 - [시작하기](https://github.com/adfit/adfit-ios-sdk/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 - [배너광고 연동](https://github.com/adfit/adfit-ios-sdk/wiki/%EB%B0%B0%EB%84%88-%EA%B4%91%EA%B3%A0-%EC%97%B0%EB%8F%99)
+- [개인정보 보호 정책 안내사항](https://github.com/adfit/adfit-ios-sdk/wiki/iOS14-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EB%B3%B4%ED%98%B8-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%AC%EC%9A%A9-%EC%A0%95%EC%B1%85-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%A7%A4%EC%B2%B4-%EC%95%88%EB%82%B4%EC%82%AC%ED%95%AD)
