@@ -11,5 +11,6 @@
 </pre>
 
 ## 참고 사이트
+* [카카오 AdFit - 공지사항](https://adfit.kakao.com/notice/read?seq=291)
 * [App Store Connect 개인정보 보호](https://developer.apple.com/kr/news/?id=vlj9jty9)
 * [사용자 개인정보 보호 및 데이터 사용](https://developer.apple.com/kr/app-store/user-privacy-and-data-use/)
