@@ -13,4 +13,3 @@
 ## 참고 사이트
 * [App Store Connect 개인정보 보호](https://developer.apple.com/kr/news/?id=vlj9jty9)
 * [User Privacy and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
-* 자세한 내용은 개발가이드 샘플을 참고 하시길 바랍니다.
